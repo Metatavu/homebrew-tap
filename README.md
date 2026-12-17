@@ -36,6 +36,7 @@ Preferred for CI: an image that already contains the tool beats installing one p
 | Tool | Source | Platforms |
 |---|---|---|
 | `severa` | [severa-cli](https://github.com/Metatavu/severa-cli) | macOS arm64, Linux amd64, Linux arm64 |
+| `venhe-support` | [honkalampi-messaging-support-cli](https://github.com/Metatavu/honkalampi-messaging-support-cli) | macOS arm64, Linux amd64, Linux arm64 |
 
 No Intel macOS build: Apple stopped shipping those Macs in 2023, and Rosetta translates x86
 to arm rather than the reverse, so there is nothing to fall back to. Windows is covered by
